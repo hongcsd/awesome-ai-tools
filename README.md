@@ -392,6 +392,7 @@ We publish regular updates of this repo in the [Altern Newsletter](http://newsle
 ## Video
 
 - [RunwayML](https://runwayml.com/) - Magical AI tools, realtime collaboration, precision editing, and more. Your next-generation content creation suite.
+- [Seeli.ai](https://seeli.ai/) — No-prompt AI Video Agent and multi-model studio: plan scripts and editable storyboards for 0 credits, lock character faces and voices, tweak single shots, and render with Seedance 2.6, HappyWan, Nano Banana 3, Qwen-Image 3.0, and Seedream 5.5 using non-expiring pay-as-you-go credits.
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
 - [Rephrase AI](https://www.rephrase.ai/) - Rephrase's technology enables hyper-personalized video creation at scale that drive engagement and business efficiencies.
 - [Hour One](https://hourone.ai/) - Turn text into video, featuring virtual presenters, automatically.
